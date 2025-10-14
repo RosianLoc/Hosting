@@ -1,0 +1,341 @@
+/* Reset body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: black;
+  margin: 0;
+  padding: 0;
+}
+
+/* Wrapper container */
+.wrapper {
+  background-color: #222;
+  padding: 20px;
+  width: 1000px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  margin: 20px auto; /* Căn giữa wrapper */
+}
+/* Styling for tags */
+#tag {
+  list-style-type: none;
+  padding: 4px;
+  margin: 0;
+  background-color: red;
+  width: fit-content;
+  border-radius: 4px;
+  font-size: 14px;
+  color: white;
+}
+/* Search container */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Box for each button */
+.box {
+  background-color: black;
+  color: white;
+  padding: 10px 15px;
+  margin: 0 10px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Hover effect for the boxes */
+.box:hover {
+  background-color: gray;
+}
+
+/* Logo icon inside the box */
+.logo-icon {
+  width: 100px;
+  height: 40px;
+  margin-right: 8px;
+}
+
+/* General icon in the box */
+.icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+}
+
+/* Search input box */
+#search-box {
+  width: 380px;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: black;
+  color: white;
+}
+
+/* Styling for error or information messages */
+#thongcam {
+  list-style-type: none;
+  padding: 0;
+  margin: 20px 0;
+  text-align: center;
+  font-size: 16px;
+  color: red;
+  background-color: black;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  padding: 10px;
+}
+
+/* Container for the tag movie */
+.tag-movie-container {
+  display: flex;
+  justify-content: center; /* Căn giữa theo chiều ngang */
+  align-items: center; /* Căn giữa theo chiều dọc */
+  text-align: center;
+  color: antiquewhite;
+  margin-top: 20px; /* Khoảng cách trên nếu cần */
+  border-radius: 10px;
+}
+
+/* Movie list styling */
+#movie-list {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+/* Individual movie items */
+#movie-list li {
+  background-color: black;
+  padding: 8px;
+  margin-bottom: 4px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  color: #ccc;
+}
+
+/* Flexbox for movie list */
+.tag-movie-list {
+  display: flex;
+  justify-content: center; /* Căn giữa các box */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  flex-wrap: nowrap;
+  overflow-x: auto; /* Cho phép cuộn ngang nếu cần */
+}
+
+/* Individual boxes inside movie list */
+.tag-movie-list li {
+  padding: 10px;
+  border: 1px solid #ccc;
+  margin: 0 10px; /* Giảm khoảng cách giữa các box */
+  flex: 1 1 150px; /* Thay đổi để box có kích thước tối thiểu 150px */
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 120px; /* Chiều rộng tối thiểu */
+  max-width: 150px; /* Chiều rộng tối đa */
+}
+
+/* Label styling */
+.tag-movie-list label {
+  margin-bottom: 10px;
+  font-size: 14px;
+  text-align: center; /* Căn giữa nội dung label */
+  width: 100%; /* Đảm bảo label chiếm toàn bộ chiều rộng box */
+}
+
+/* Button styling */
+.tag-movie-list button {
+  padding: 8px;
+  font-size: 12px;
+  cursor: pointer;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+  flex-shrink: 0; /* Để nút không bị co lại */
+}
+/* Hover effect for buttons */
+.tag-movie-list button:hover {
+  background-color: #666; /* Màu nền khi di chuột */
+  color: #fff; /* Màu chữ khi di chuột */
+}
+.p1,
+.p2,
+.p3,
+.p4 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p5,
+.p6,
+.p7,
+.p8 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p9,
+.p10,
+.p11,
+.p12 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p13,
+.p14,
+.p15,
+.p16 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p17,
+.p18,
+.p19,
+.p20 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p21,
+.p22,
+.p23,
+.p24 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p25,
+.p26,
+.p27,
+.p28 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p29,
+.p30,
+.p31,
+.p32 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p33,
+.p34,
+.p35,
+.p36 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p37,
+.p38,
+.p39,
+.p40 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p41,
+.p42,
+.p43,
+.p44 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p45,
+.p46,
+.p47,
+.p48 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p49,
+.p50,
+.p51,
+.p52 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p53,
+.p54,
+.p55,
+.p56 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p57,
+.p58,
+.p59,
+.p60 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p61,
+.p62,
+.p63,
+.p64 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p65,
+.p66,
+.p67,
+.p68 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p69,
+.p70,
+.p71,
+.p72 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p73,
+.p74,
+.p75,
+.p76 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p77,
+.p78,
+.p79,
+.p80 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
+.p81,
+.p82,
+.p83,
+.p84 {
+  max-width: 100%;
+  height: auto;
+  width: calc(25% - 10px);
+}
