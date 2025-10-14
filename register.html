@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký - Phim5.edu.vaa.com.vn.hết</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-box">
+            <div class="logo">
+                <img src="LOGO.png" alt="Logo" class="logo-img">
+            </div>
+            <h2>Đăng ký</h2>
+            <form id="registerForm">
+                <div class="input-group">
+                    <input type="text" id="regUsername" placeholder="Tên đăng nhập" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Email" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="regPassword" placeholder="Mật khẩu" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="confirmPassword" placeholder="Xác nhận mật khẩu" required>
+                </div>
+                <div class="input-group" id="verifyGroup" style="display: none;">
+                    <input type="text" id="verifyCode" placeholder="Nhập mã xác thực" maxlength="6">
+                    <button type="button" id="resendBtn" class="resend-btn">Gửi lại mã</button>
+                </div>
+                <button type="submit" class="auth-btn" id="registerBtn">Gửi mã xác thực</button>
+            </form>
+            <div class="auth-links">
+                <p>Đã có tài khoản? <a href="login.html">Đăng nhập</a></p>
+                <p><a href="list.html">Quay về trang chủ</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="auth.js"></script>
+</body>
+</html>
