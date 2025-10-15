@@ -148,7 +148,7 @@ body {
 
 /* Label styling */
 .tag-movie-list label {
-  margin-bottom: 10px;
+    margin-bottom: 10px;
   font-size: 14px;
   text-align: center; /* Căn giữa nội dung label */
   width: 100%; /* Đảm bảo label chiếm toàn bộ chiều rộng box */
